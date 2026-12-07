@@ -23,8 +23,20 @@
   window.addEventListener('scroll', onScroll, { passive: true });
   onScroll();
 
-  /* 2. Staggered scroll-reveal choreography */
-  const revealEls = document.querySelectorAll('[data-reveal]');
+  /* 2. Staggered scroll-reveal choreography (bulletproof on hash jumps & fast scroll) */
+  const revealEls = Array.from(document.querySelectorAll('[data-reveal]'));
+  const checkVisible = () => {
+    const vh = window.innerHeight || document.documentElement.clientHeight;
+    const hashId = window.location.hash ? window.location.hash.slice(1) : '';
+    revealEls.forEach((el) => {
+      if (el.classList.contains('is-visible')) return;
+      const rect = el.getBoundingClientRect();
+      if (rect.top < vh + 80 || (hashId && el.id === hashId)) {
+        el.classList.add('is-visible');
+      }
+    });
+  };
+
   if (!reduced && 'IntersectionObserver' in window && revealEls.length) {
     const io = new IntersectionObserver(
       (entries) => {
@@ -35,13 +47,17 @@
           }
         });
       },
-      { threshold: 0.01, rootMargin: '0px 0px 40px 0px' }
+      { threshold: 0.01, rootMargin: '0px 0px 80px 0px' }
     );
     revealEls.forEach((el) => {
       const delay = el.getAttribute('data-delay');
       if (delay) el.style.setProperty('--delay', delay + 'ms');
       io.observe(el);
     });
+    window.addEventListener('scroll', checkVisible, { passive: true });
+    window.addEventListener('hashchange', checkVisible);
+    requestAnimationFrame(checkVisible);
+    setTimeout(checkVisible, 250);
   } else {
     revealEls.forEach((el) => el.classList.add('is-visible'));
   }

@@ -46,6 +46,10 @@ body {
   overflow-x: clip;
 }
 
+[id] {
+  scroll-margin-top: 88px;
+}
+
 img { max-width: 100%; height: auto; display: block; }
 
 code {
@@ -607,20 +611,20 @@ html.js-anim [data-reveal].is-visible {
 }
 
 .glance-card {
-  background: var(--bg);
-  border: 1px solid var(--line);
-  border-radius: 12px;
-  padding: 24px 22px;
+  background: transparent;
+  border: none;
+  border-top: 2px solid var(--line-dark);
+  border-radius: 0;
+  padding: 20px 4px 6px 0;
   display: flex;
   flex-direction: column;
   gap: 10px;
-  transition: transform 0.28s var(--ease), box-shadow 0.28s var(--ease), border-color 0.22s ease;
+  transition: transform 0.26s var(--ease), border-color 0.22s ease;
 }
 
 .glance-card:hover {
-  transform: translateY(-4px);
-  border-color: rgba(180, 59, 32, 0.28);
-  box-shadow: 0 12px 30px rgba(20, 20, 19, 0.07);
+  transform: translateY(-3px);
+  border-top-color: var(--accent);
 }
 
 .glance-num {
@@ -1401,35 +1405,57 @@ dialog.lightbox::backdrop {
   border-radius: 8px;
 }
 
-/* ================= ABOUT PAGE: QUICK FACTS, STANDARDIZED PHOTOS & PERSONAL LIFE ================= */
-.facts-grid {
-  margin-top: 34px;
+/* ================= ABOUT PAGE: BORDERLESS FACTS, STANDARDIZED PHOTOS & PERSONAL LIFE ================= */
+.facts-editorial {
+  margin-top: 38px;
+  padding-top: 28px;
+  border-top: 1px solid var(--line);
   display: grid;
   grid-template-columns: repeat(3, 1fr);
-  gap: 16px;
+  gap: 24px 36px;
 }
 
-.fact-box {
-  background: var(--bg);
-  border: 1px solid var(--line);
-  border-radius: 10px;
-  padding: 16px 18px;
+.fact-item {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  padding-left: 14px;
+  border-left: 2px solid var(--line-dark);
+  transition: border-color 0.22s ease, transform 0.24s var(--ease);
 }
 
-.fact-box span {
-  display: block;
+.fact-item:hover {
+  border-left-color: var(--accent);
+  transform: translateX(3px);
+}
+
+.fact-item span {
   font-family: var(--mono);
   font-size: 0.7rem;
   text-transform: uppercase;
-  letter-spacing: 0.07em;
+  letter-spacing: 0.08em;
   color: var(--ink-3);
-  margin-bottom: 5px;
 }
 
-.fact-box strong {
-  font-size: 0.92rem;
+.fact-item strong {
+  font-size: 0.93rem;
   font-weight: 600;
   color: var(--ink);
+  line-height: 1.45;
+}
+
+.teaching-group-label {
+  font-family: var(--mono);
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin: 44px 0 18px;
+}
+
+.teaching-group-label:first-of-type {
+  margin-top: 0;
 }
 
 .photo-pair {
@@ -1473,6 +1499,9 @@ dialog.lightbox::backdrop {
 
 .photo-frame--board img { object-position: center 58%; }
 .photo-frame--food img { object-position: center 52%; }
+.photo-frame--land img { object-position: 44% 50%; }
+.photo-frame--store img { object-position: center 28%; }
+.photo-frame--outdoor img { object-position: 54% 35%; }
 
 .editorial-fig figcaption {
   font-size: 0.89rem;
@@ -1551,7 +1580,7 @@ dialog.lightbox::backdrop {
   .project-split,
   .press-grid,
   .photo-pair,
-  .facts-grid {
+  .facts-editorial {
     grid-template-columns: 1fr;
   }
   .hero-portrait { margin-left: 0; max-width: 340px; }

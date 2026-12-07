@@ -4,13 +4,13 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
-  <title>Projects — Nguyễn Bình | ARES-NAV, Blueprint English Studio &amp; Software Builds</title>
-  <meta name="description" content="Software and engineering projects built by Nguyễn Bình (Trường THCS Mỹ Phước): ARES-NAV Mars Navigation (NASA Space Apps 2026 2nd Prize), Blueprint English Studio homework software, KHKT AI IELTS platform, Digital SAT simulator, and classroom games." />
+  <title>Projects — Nguyễn Bình | ARES-NAV, IELTS Blueprint, Achieve of Games &amp; ScreenGuard</title>
+  <meta name="description" content="Software and engineering builds by Nguyễn Bình (Trường THCS Mỹ Phước): ARES-NAV Mars Navigation, IELTS Blueprint adaptive platform, Achieve of Games (16 standalone educational games), Blueprint English Studio, ScreenGuard, Digital SAT simulator, and exam tools." />
   <meta name="author" content="Nguyễn Bình" />
   <link rel="canonical" href="https://nguyenbill296william-debug.github.io/projects.html" />
   <meta property="og:type" content="website" />
   <meta property="og:title" content="Projects — Nguyễn Bình" />
-  <meta property="og:description" content="ARES-NAV Mars Navigation, Blueprint English Studio homework portal, KHKT AI IELTS platform, Digital SAT simulator, and open-source classroom tools." />
+  <meta property="og:description" content="ARES-NAV Mars Navigation, IELTS Blueprint live platform, Achieve of Games (16 games), Blueprint English Studio, ScreenGuard, and SAT mock tools." />
   <meta property="og:image" content="https://nguyenbill296william-debug.github.io/images/og-preview.png" />
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -19,11 +19,12 @@
   <link rel="stylesheet" href="./styles.css" />
 </head>
 <body>
+  <div class="scroll-progress" aria-hidden="true"></div>
   <a class="skip-link" href="#main-content">Skip to content</a>
 
   <header class="site-header">
     <div class="wrap nav-bar">
-      <a class="site-brand" href="./index.html">Nguyễn Bình</a>
+      <a class="site-brand" href="./index.html"><span class="brand-mark" aria-hidden="true">B</span> Nguyễn Bình</a>
       <nav aria-label="Primary navigation">
         <ul class="site-nav">
           <li><a href="./index.html">Home</a></li>
@@ -37,36 +38,37 @@
 
   <main id="main-content">
     <section class="page-head">
-      <div class="wrap">
-        <div class="kicker">Software &amp; Engineering</div>
-        <h1 class="page-title">Projects</h1>
+      <div class="wrap" data-reveal>
+        <div class="kicker kicker--accent">Software &amp; Engineering &middot; 7 Complete Builds</div>
+        <h1 class="page-title">Things I&rsquo;ve <em>Built</em></h1>
         <p class="lead">
-          Each system below was built from scratch for a concrete purpose—from guiding astronauts across Mars
-          without GPS to running my own live English classes and practice exams.
+          Every project here started with a real problem I ran into&mdash;from navigating astronauts across Mars without GPS
+          and tracking 960 IELTS questions adaptively, to building 16 games for my English classes and a webcam app that
+          switches tabs the second someone walks behind my desk.
         </p>
       </div>
     </section>
 
-    <section class="section no-border" style="padding-top: 32px;">
+    <section class="section no-border" style="padding-top: 36px;">
       <div class="wrap">
-        <div class="tab-nav" role="tablist" aria-label="Filter projects by category">
-          <button type="button" class="tab-btn active" data-filter="all" role="tab" aria-selected="true">All <span class="tab-count">6</span></button>
-          <button type="button" class="tab-btn" data-filter="space" role="tab" aria-selected="false">Space &amp; Research <span class="tab-count">2</span></button>
-          <button type="button" class="tab-btn" data-filter="edtech" role="tab" aria-selected="false">Teaching &amp; Homework <span class="tab-count">2</span></button>
-          <button type="button" class="tab-btn" data-filter="games" role="tab" aria-selected="false">Games &amp; Utilities <span class="tab-count">2</span></button>
+        <div class="tab-nav" role="tablist" aria-label="Filter projects by category" data-filter-group="projects">
+          <button type="button" class="tab-btn active" data-filter="all" role="tab" aria-selected="true">All <span class="tab-count">7</span></button>
+          <button type="button" class="tab-btn" data-filter="research" role="tab" aria-selected="false">Space &amp; AI Research <span class="tab-count">2</span></button>
+          <button type="button" class="tab-btn" data-filter="edtech" role="tab" aria-selected="false">Teaching &amp; Games <span class="tab-count">3</span></button>
+          <button type="button" class="tab-btn" data-filter="systems" role="tab" aria-selected="false">Systems &amp; Security <span class="tab-count">2</span></button>
         </div>
 
         <!-- 01. ARES-NAV -->
-        <article id="ares-nav" class="project-entry" data-category="space">
+        <article id="ares-nav" class="project-entry" data-filter-item="projects" data-category="research" data-reveal>
           <div class="project-top">
             <div>
-              <div class="kicker">01 &middot; NASA Space Apps Challenge 2026 &middot; 2nd Prize (U15, Hanoi) &middot; Team NASA-10-INTERPLANETA</div>
+              <div class="kicker kicker--accent">01 &middot; NASA Space Apps Challenge 2026 &middot; 2nd Prize (U15, Hanoi) &middot; Team NASA-10-INTERPLANETA</div>
               <h2>ARES-NAV: Martian Orbital-to-Surface Navigation &amp; 3D AR Visor</h2>
               <p>An offline-capable browser flight console, 3D HiRISE terrain table, metabolic suit-physics pathfinder, and smartphone stereoscopic 3D visor built for human Mars exploration.</p>
             </div>
             <div class="project-links">
-              <a class="btn-primary" href="https://nguyenbill296william-debug.github.io/ares-nav/" target="_blank" rel="noopener noreferrer">Live Demo &#8599;</a>
-              <a class="btn-outline" href="https://github.com/nguyenbill296william-debug/ares-nav" target="_blank" rel="noopener noreferrer">GitHub &#8599;</a>
+              <a class="btn-primary" href="https://nguyenbill296william-debug.github.io/ares-nav/" target="_blank" rel="noopener noreferrer">Live Demo <span class="arr arr-ne">&#8599;</span></a>
+              <a class="btn-outline" href="https://github.com/nguyenbill296william-debug/ares-nav" target="_blank" rel="noopener noreferrer">GitHub <span class="arr arr-ne">&#8599;</span></a>
             </div>
           </div>
 
@@ -93,7 +95,7 @@
               </div>
               <div class="detail-block">
                 <h3>The Solution</h3>
-                <p>ARES-NAV integrates orbital Electra UHF trilateration, an 8-connected Pandolf-Santee metabolic A* pathfinder over 13,266-triangle 3D HiRISE elevation meshes (cutting primary PLSS oxygen burn by ~24%), a &lt;20 ms LAN smartphone 3D AR visor, and a SHERLOC/PIXL Flight Data File micro-lab.</p>
+                <p>ARES-NAV integrates orbital Electra UHF trilateration, an 8-connected Pandolf&ndash;Santee metabolic A* pathfinder over 13,266-triangle 3D HiRISE elevation meshes (cutting primary PLSS oxygen burn by ~24%), a &lt;20 ms LAN smartphone 3D AR visor, and a SHERLOC/PIXL Flight Data File micro-lab.</p>
               </div>
             </div>
             <aside class="detail-block spec-panel" aria-label="ARES-NAV Tech Stack and NASA Data">
@@ -104,141 +106,202 @@
           </div>
         </article>
 
-        <!-- 02. BLUEPRINT ENGLISH STUDIO (HOMEWORK ASSIGNER SOFTWARE) -->
-        <article id="blueprint-studio" class="project-entry" data-category="edtech">
+        <!-- 02. IELTS BLUEPRINT (KHKT 2ND PRIZE) -->
+        <article id="ielts-platform" class="project-entry" data-filter-item="projects" data-category="research" data-reveal>
           <div class="project-top">
             <div>
-              <div class="kicker">02 &middot; Full-Stack Classroom Software &middot; Production ESL Portal</div>
-              <h2>Blueprint English Studio (Homework Assigner)</h2>
-              <p>Custom homework assignment software and educator command center built from scratch to manage my own English classes without relying on messy chat worksheets.</p>
+              <div class="kicker kicker--accent">02 &middot; Vietnam Science &amp; Engineering Fair (KHKT 2026) &middot; 2nd Prize School &amp; City</div>
+              <h2>IELTS Blueprint: Adaptive AI &amp; Speaking Platform</h2>
+              <p>A live adaptive-learning platform layered over 101 full IELTS practice exams (960 structured questions) that decides what each learner should drill next, how hard it should be, and where their errors cluster.</p>
             </div>
             <div class="project-links">
-              <a class="btn-outline" href="https://drive.google.com/drive/folders/17pE_2QP2Sz9ppyXtOytPpPT4lNchVIE4" target="_blank" rel="noopener noreferrer">Teaching Archive &#8599;</a>
+              <a class="btn-primary" href="https://postventral-untiredly-francesco.ngrok-free.dev/" target="_blank" rel="noopener noreferrer">Open Live Platform <span class="arr arr-ne">&#8599;</span></a>
             </div>
           </div>
 
-          <div class="project-split">
-            <figure class="brand-square">
-              <img src="./images/blueprint-logo.png" alt="Blueprint English Studio brand mark" loading="lazy" />
+          <div class="media-pair">
+            <figure class="figure-clean">
+              <div class="media-box media-box--contain">
+                <img src="./images/project-ielts-practice.jpg" alt="IELTS Blueprint practice telemetry dashboard showing daily questions answered across Reading, Listening, Writing, and Speaking" loading="lazy" />
+              </div>
+              <figcaption>IELTS Blueprint analytics tracking daily practice velocity, accuracy, and four-skill activity over time.</figcaption>
             </figure>
+            <figure class="figure-clean">
+              <div class="media-box media-box--contain">
+                <img src="./images/project-ielts-breakdown.jpg" alt="IELTS Blueprint breakdown by skill and activity type across lessons, mock tests, rapid rounds, and placement tests" loading="lazy" />
+              </div>
+              <figcaption>Granular breakdown across Reading, Listening, Writing, Speaking, lesson drills, mock tests, and rapid rounds.</figcaption>
+            </figure>
+          </div>
 
-            <div class="detail-block">
-              <h3>Architecture &amp; Core Features</h3>
-              <p>Built on a Python FastAPI backend and SQLite database with two dedicated interfaces—a private student portal (30-day HttpOnly HMAC-signed sessions) and a password-protected Educator Command Center.</p>
-              <ul class="clean-ul">
-                <li><strong>Closed Daily Learning Loop:</strong> Structured multi-step homework assignments modeled on Khan Academy Kids.</li>
-                <li><strong>Studio Neural Reading Voice:</strong> Dual Gemini 2.5 Flash TTS + free Neural Edge TTS synthesis with local disk caching.</li>
-                <li><strong>Interactive Reading &amp; Storybooks:</strong> 12 illustrated digital storybooks plus an upright full-color Student Book PDF viewer.</li>
-                <li><strong>8 Bridged Classroom Games:</strong> Custom HTML5 editions of <em>Subway Surfers</em>, <em>Super Mario</em>, <em>EduPool</em>, <em>Tank War</em>, <em>Flappy</em>, <em>Golf Dash</em>, <em>Breakout</em>, and <em>Whack-a-Mole</em> linked directly to homework completion.</li>
-                <li><strong>Operations:</strong> Automated parent SMTP email reminders, CSV exports, and one-click ngrok/VPS live hosting.</li>
-              </ul>
-              <p class="spec-line">Python &middot; FastAPI &middot; SQLite &middot; Gemini &amp; Edge TTS &middot; SMTP &middot; Vanilla JS</p>
+          <div class="asym-grid">
+            <div class="narrative-stack">
+              <div class="detail-block">
+                <h3>Cold-Start Adaptive Intelligence</h3>
+                <p>Standard item-response calibration needs thousands of student attempts before becoming useful. To solve cold-start sparsity from day one, I separated instrumentation from recommendation&mdash;tagging questions with prior difficulty estimates and an orthogonal subskill taxonomy (e.g., inference, paraphrase recognition, distractor resistance), then refining learner models continuously as real attempts arrive.</p>
+              </div>
+              <div class="detail-block">
+                <h3>Four-Skill Practice &amp; Speaking Pipeline</h3>
+                <p>Supports timed full mock tests, rapid-fire subskill rounds, guided writing lessons, and live browser microphone speaking drills with structured diagnostics and error-pattern reporting.</p>
+              </div>
             </div>
+            <aside class="detail-block spec-panel" aria-label="IELTS Blueprint Technical Stack">
+              <h3>Platform Specs</h3>
+              <p>Built on a pointer-indexed <code>exam_data.json</code> corpus (101 exams, 960 items) with sparse SQLite <code>QuestionTag</code> overlays, Google OAuth &amp; email sign-in, and educator reporting tools.</p>
+              <p class="spec-line">Python &middot; Flask &middot; SQLite &middot; Web Audio API &middot; Google OAuth &middot; Linux VPS</p>
+            </aside>
           </div>
         </article>
 
-        <!-- 03. KHKT ADAPTIVE AI IELTS PLATFORM -->
-        <article id="ielts-platform" class="project-entry" data-category="space">
+        <!-- 03. ACHIEVE OF GAMES (16 STANDALONE EDUCATIONAL GAMES) -->
+        <article id="achieve-of-games" class="project-entry" data-filter-item="projects" data-category="edtech" data-reveal>
           <div class="project-top">
             <div>
-              <div class="kicker">03 &middot; Vietnam Science &amp; Engineering Fair (Khoa học Kỹ thuật — KHKT 2026) &middot; 2nd Prize School &amp; City</div>
-              <h2>Adaptive AI IELTS &amp; Speaking Platform</h2>
-              <p>An additive adaptive-learning layer built over 101 full practice exams and 960 structured questions to personalize difficulty, subskill drills, and speaking feedback.</p>
+              <div class="kicker kicker--accent">03 &middot; Live Web Arcade &middot; 16 Standalone Educational Games</div>
+              <h2>Achieve of Games &mdash; Blueprint Complete Game Collection</h2>
+              <p>All 16 iterated classroom arcade and language games compiled into a single live Netlify hub with offline HD vocabulary photo packs, speech synthesis, and instant topic switching.</p>
             </div>
-          </div>
-
-          <div class="two-col">
-            <div class="detail-block">
-              <h3>Cold-Start Intelligence Layer</h3>
-              <p>Standard item-response calibration requires thousands of attempts before becoming useful. To solve cold-start sparsity for new classrooms, I separated instrumentation from recommendation—assigning prior item difficulties and subskill taxonomies on day one, then refining learner profiles continuously as practice data arrives.</p>
-            </div>
-            <div class="detail-block">
-              <h3>Live Speaking Pipeline &amp; Deployment</h3>
-              <p>Includes browser microphone recording, automated speech reporting and error-pattern classification, and tailored next-activity recommendations served from a live Linux VPS.</p>
-              <p class="spec-line">Python &middot; Flask &middot; SQLite &middot; Web Audio API &middot; Linux VPS</p>
-            </div>
-          </div>
-        </article>
-
-        <!-- 04. DIGITAL SAT MOCK SIMULATOR -->
-        <article id="sat-mock" class="project-entry" data-category="edtech">
-          <div class="project-top">
-            <div>
-              <div class="kicker">04 &middot; Assessment Software &middot; 8 Full-Length Practice Tests</div>
-              <h2>Digital SAT Bluebook Mock Test Suite</h2>
-              <p>A local Bluebook-style Digital SAT simulator built for my own December SAT preparation, featuring 784 calibrated questions across 8 timed full-length exams.</p>
+            <div class="project-links">
+              <a class="btn-primary" href="https://achieve-of-games.netlify.app/" target="_blank" rel="noopener noreferrer">Play All 16 Games <span class="arr arr-ne">&#8599;</span></a>
+              <a class="btn-outline" href="https://github.com/nguyenbill296william-debug/My-Tech-Projects" target="_blank" rel="noopener noreferrer">My-Tech-Projects <span class="arr arr-ne">&#8599;</span></a>
             </div>
           </div>
 
           <div class="project-split">
             <figure class="figure-clean">
               <div class="media-box">
-                <img src="./images/project-sat-mock.jpg" alt="Digital SAT Bluebook Mock Test Suite built by Nguyễn Bình showing 8 full-length tests and 7-day countdown tracker" loading="lazy" />
+                <img src="./images/project-achieve-of-games.jpg" alt="Achieve of Games hub showing EduPool vs Bot, Flappy Bird, Tank Battle, Whack-a-Mole, Neon Breakout, Golf Dash, Subway Surfers, and Super Mario Bros" loading="lazy" />
+              </div>
+              <figcaption>Live Netlify launcher with a 10-topic vocabulary picker (188 offline HD real photos) powering every game.</figcaption>
+            </figure>
+
+            <div class="detail-block">
+              <h3>16 Playable Games Across Two Studios</h3>
+              <ul class="clean-ul">
+                <li><strong>Class Arcade Classics (8 Games):</strong> <em>EduPool vs Pro AI Bot</em>, <em>Flappy Bird</em> (Kids Easy &amp; Classic), <em>Tank Battle</em> (destructible terrain + wind physics), <em>Whack-a-Mole</em> (3D Power-Up Cards), <em>Neon Breakout</em> (5 stages + Chain TNT), <em>Golf Dash</em> (8 courses), <em>Subway Surfers</em>, and <em>Super Mario Bros</em>.</li>
+                <li><strong>Word &amp; Grammar Studio (8 Games):</strong> <em>Picture Word Search</em>, <em>Picture Match</em>, <em>Listen &amp; Tap</em>, <em>Photo Knoword</em>, <em>Sentence Builder</em>, <em>Word Scramble</em>, <em>Photo Memory Flip</em> (3D flip), and <em>True or False Blitz</em>.</li>
+                <li><strong>Shared Offline Bridge:</strong> A unified <code>ow2-bridge.js</code> quiz and speech layer bundling 188 HD vocabulary photos across 10 themes (Space, Safari, Ocean, Dinosaurs, Around the World&hellip;) that runs offline or plugs straight into Blueprint English Studio.</li>
+              </ul>
+              <p class="spec-line">HTML5 Canvas &middot; Vanilla JS &middot; Custom Game Loops &middot; Netlify</p>
+            </div>
+          </div>
+        </article>
+
+        <!-- 04. BLUEPRINT ENGLISH STUDIO (HOMEWORK ASSIGNER SOFTWARE) -->
+        <article id="blueprint-studio" class="project-entry" data-filter-item="projects" data-category="edtech" data-reveal>
+          <div class="project-top">
+            <div>
+              <div class="kicker">04 &middot; Full-Stack Classroom Software &middot; Production ESL Portal</div>
+              <h2>Blueprint English Studio (Homework Assigner)</h2>
+              <p>Custom homework assignment platform and Educator Command Center built from scratch to manage my own English classes cleanly instead of scattering worksheets in chat apps.</p>
+            </div>
+          </div>
+
+          <div class="project-split">
+            <figure class="figure-clean">
+              <div class="media-box">
+                <img src="./images/project-blueprint-studio.jpg" alt="Blueprint English Studio illustrated student portal sign-in screen" loading="lazy" />
+              </div>
+              <figcaption>Student sign-in portal with custom storybook illustration and persistent 30-day HMAC-signed sessions.</figcaption>
+            </figure>
+
+            <div class="detail-block">
+              <h3>Architecture &amp; Core Features</h3>
+              <p>Engineered on a Python FastAPI backend and SQLite database with two dedicated interfaces&mdash;a warm student portal and a password-protected Educator Command Center.</p>
+              <ul class="clean-ul">
+                <li><strong>Closed Daily Learning Loop:</strong> Structured multi-step daily assignments modeled on Khan Academy Kids.</li>
+                <li><strong>Studio Neural Reading Voice:</strong> Dual Gemini 2.5 Flash TTS + free Neural Edge TTS engine with local disk caching.</li>
+                <li><strong>Interactive Reading &amp; Storybooks:</strong> 12 illustrated digital storybooks plus an upright full-color Student Book PDF viewer.</li>
+                <li><strong>Bridged Classroom Games &amp; Ops:</strong> Connects directly to my HTML5 learning games, automates SMTP parent email reminders, exports CSV progress, and launches via ngrok/VPS.</li>
+              </ul>
+              <p class="spec-line">Python &middot; FastAPI &middot; SQLite &middot; Gemini &amp; Edge TTS &middot; HMAC Sessions &middot; SMTP</p>
+            </div>
+          </div>
+        </article>
+
+        <!-- 05. DIGITAL SAT MOCK SIMULATOR -->
+        <article id="sat-mock" class="project-entry" data-filter-item="projects" data-category="edtech" data-reveal>
+          <div class="project-top">
+            <div>
+              <div class="kicker">05 &middot; Assessment Software &middot; 8 Full-Length Practice Tests</div>
+              <h2>Digital SAT Bluebook Mock Test Suite</h2>
+              <p>A local Bluebook-style Digital SAT simulator built for my own SAT preparation, packing 784 calibrated questions across 8 timed full-length exams.</p>
+            </div>
+          </div>
+
+          <div class="project-split">
+            <figure class="figure-clean">
+              <div class="media-box">
+                <img src="./images/project-sat-mock.jpg" alt="Digital SAT Bluebook Mock Test Suite showing 8 full-length tests and 7-day countdown tracker" loading="lazy" />
               </div>
               <figcaption>Main exam dashboard with strict test-day timer, module breakdown, and 7-day sprint tracker.</figcaption>
             </figure>
 
             <div class="detail-block">
               <h3>Authentic Test-Day Environment</h3>
-              <p>Replicates the real College Board Bluebook interface so timing and tooling feel second nature: built-in graphing calculator, formula reference sheet, passage highlighter, option eliminator, strict unpausable countdown mode, and score history tracking.</p>
+              <p>Replicates the real College Board Bluebook workflow so test-day pacing feels second nature: built-in graphing calculator, formula reference sheet, passage highlighter, option eliminator, strict unpausable countdown mode, and full score history tracking.</p>
               <p class="spec-line">HTML5 &middot; CSS3 &middot; Vanilla JavaScript &middot; Python Local Server</p>
             </div>
           </div>
         </article>
 
-        <!-- 05. GEOMETRY DASH ARENA & CLASSROOM GAMES -->
-        <article id="classroom-games" class="project-entry" data-category="games">
+        <!-- 06. SCREENGUARD (MOTION-SENSING TAB SWITCHER) -->
+        <article id="screenguard" class="project-entry" data-filter-item="projects" data-category="systems" data-reveal>
           <div class="project-top">
             <div>
-              <div class="kicker">05 &middot; Interactive Game Dev &middot; Live Classroom Competitions</div>
-              <h2>Geometry Dash Arena, Subway Surfers &amp; Tank War</h2>
-              <p>Browser-based arcade games refactored into multiplayer classroom quiz arenas to keep English lessons lively and competitive.</p>
+              <div class="kicker kicker--accent">06 &middot; Desktop Computer Vision &amp; Win32 Systems &middot; Packaged Windows App</div>
+              <h2>ScreenGuard: Motion-Detection Auto Tab Switcher</h2>
+              <p>A standalone Windows desktop utility (v2.0.0) that watches a webcam or phone IP camera and automatically switches tabs, hides apps, or locks your screen the instant movement enters your chosen zone.</p>
+            </div>
+          </div>
+
+          <div class="asym-grid">
+            <div class="narrative-stack">
+              <div class="detail-block">
+                <h3>How It Works Under the Hood</h3>
+                <p>Instead of calling heavy cloud models, ScreenGuard runs fast local computer vision with OpenCV and NumPy&mdash;combining adaptive background modeling (configurable pixel threshold, trigger percentage, and background learning rate) over a user-drawn camera detection zone, with smart arming delays, quiet-period auto-rearm, and cooldown timers.</p>
+              </div>
+              <div class="detail-block">
+                <h3>Native Windows Integration</h3>
+                <p>Talks directly to native Win32 DLLs (<code>user32</code>, <code>kernel32</code>, <code>dwmapi</code>) via Python <code>ctypes</code> to enumerate real Alt+Tab windows, cleanly release held modifier keys before firing actions, register global hotkeys (<code>Ctrl+Alt+H</code> hide / <code>Ctrl+Alt+P</code> pause), enforce single-instance mutex locks, and support five customizable responses: <strong>Alt+Tab</strong>, jump to a specific app or tab title, minimize all windows, or lock the workstation.</p>
+              </div>
+            </div>
+            <aside class="detail-block spec-panel" aria-label="ScreenGuard Specs">
+              <h3>Desktop App Specs</h3>
+              <p>Packaged as a zero-terminal standalone <code>ScreenGuard.exe</code> with persistent JSON settings in <code>%APPDATA%\ScreenGuard</code>, local webcam or Phone/IP camera stream support, system tray mode, and optional Start-with-Windows registry hook.</p>
+              <p class="spec-line">Python &middot; OpenCV &middot; NumPy &middot; Tkinter &middot; Win32 ctypes &middot; PyInstaller</p>
+            </aside>
+          </div>
+        </article>
+
+        <!-- 07. SECURE EXAM PORTAL, GEOMETRY DASH ARENA & CAMERA WEB TOOLS -->
+        <article id="exam-portal" class="project-entry" data-filter-item="projects" data-category="systems" data-reveal>
+          <div class="project-top">
+            <div>
+              <div class="kicker">07 &middot; Open-Source Systems, Computer Vision &amp; Classroom Arenas</div>
+              <h2>Secure 10th-Grade Exam Portal, Camera Web Tools &amp; Geometry Dash Arena</h2>
+              <p>Fault-tolerant classroom proctoring with browser camera liveness checks, Node.js camera automation utilities, and multiplayer quiz arenas published openly on GitHub.</p>
             </div>
             <div class="project-links">
-              <a class="btn-outline" href="https://github.com/nguyenbill296william-debug/My-Tech-Projects/tree/main/Tank%20War" target="_blank" rel="noopener noreferrer">Tank War on GitHub &#8599;</a>
-              <a class="btn-outline" href="https://github.com/nguyenbill296william-debug/My-Tech-Projects" target="_blank" rel="noopener noreferrer">My-Tech-Projects &#8599;</a>
+              <a class="btn-outline" href="https://github.com/nguyenbill296william-debug/My-Tech-Projects/blob/main/10th%20Grade%20Testing%20System.zip" target="_blank" rel="noopener noreferrer">Exam Portal <span class="arr arr-ne">&#8599;</span></a>
+              <a class="btn-outline" href="https://github.com/nguyenbill296william-debug/camera-website" target="_blank" rel="noopener noreferrer">Camera Website <span class="arr arr-ne">&#8599;</span></a>
+              <a class="btn-outline" href="https://github.com/nguyenbill296william-debug/My-Tech-Projects/tree/main/Tank%20War" target="_blank" rel="noopener noreferrer">Tank War Repo <span class="arr arr-ne">&#8599;</span></a>
             </div>
           </div>
 
           <div class="project-split">
             <figure class="figure-clean">
               <div class="media-box">
-                <img src="./images/project-geometry-dash.jpg" alt="Geometry Dash Arena multiplayer quiz game built by Nguyễn Bình" loading="lazy" />
+                <img src="./images/project-geometry-dash.jpg" alt="Geometry Dash Arena multiplayer classroom quiz game built by Nguyễn Bình" loading="lazy" />
               </div>
-              <figcaption>Geometry Dash Arena team setup with Easy, Medium, and Hard timed quiz modes.</figcaption>
+              <figcaption>Geometry Dash Arena team setup with Easy, Medium, and Hard timed quiz rounds for classroom projectors.</figcaption>
             </figure>
 
             <div class="detail-block">
-              <h3>Built for Live Classrooms</h3>
-              <p>Students pick teams and play rounds where answering vocabulary or grammar questions unlocks arcade runs and power-ups. Designed to work cleanly offline on classroom projectors and integrate directly with Blueprint English Studio.</p>
-              <p class="spec-line">HTML5 Canvas &middot; JavaScript &middot; Custom Game Loop &amp; Quiz Bridge</p>
-            </div>
-          </div>
-        </article>
-
-        <!-- 06. SECURE EXAM PORTAL & CAMERA WEB TOOLS -->
-        <article id="exam-portal" class="project-entry" data-category="games">
-          <div class="project-top">
-            <div>
-              <div class="kicker">06 &middot; Open-Source Systems &amp; Computer Vision</div>
-              <h2>Secure 10th-Grade Exam Portal &amp; Camera Web Tools</h2>
-              <p>A fault-tolerant classroom testing portal with on-device camera verification, plus standalone Node.js camera automation utilities published on GitHub.</p>
-            </div>
-            <div class="project-links">
-              <a class="btn-outline" href="https://github.com/nguyenbill296william-debug/My-Tech-Projects/blob/main/10th%20Grade%20Testing%20System.zip" target="_blank" rel="noopener noreferrer">Exam Portal &#8599;</a>
-              <a class="btn-outline" href="https://github.com/nguyenbill296william-debug/camera-website" target="_blank" rel="noopener noreferrer">Camera Website &#8599;</a>
-            </div>
-          </div>
-
-          <div class="two-col">
-            <div class="detail-block">
-              <h3>Crash-Safe Classroom Proctoring</h3>
-              <p>Persists roster state, violations, and server-side countdown timers to disk every few seconds so neither a network blip nor a server restart disrupts a test. Runs face detection and liveness verification directly in the browser using MediaPipe and TensorFlow.js.</p>
-            </div>
-            <div class="detail-block">
-              <h3>Open-Source Tools</h3>
-              <p>Includes a dedicated pre-exam device check page, CSV/JSON result archiving, and companion camera web and AutoHotkey automation tools shared publicly on GitHub.</p>
-              <p class="spec-line">Node.js &middot; MediaPipe Vision &middot; TensorFlow.js &middot; AutoHotkey</p>
+              <h3>Crash-Safe Proctoring &amp; Open-Source Utilities</h3>
+              <p>The 10th-Grade Exam Portal flushes student rosters, violation logs, and server-side countdown timers to disk every few seconds so network drops or restarts never lose an exam, while running on-device face detection and liveness verification in-browser with <strong>MediaPipe</strong> and <strong>TensorFlow.js</strong>.</p>
+              <p>Alongside it, I share standalone Node.js camera web tools, AutoHotkey utilities, and classroom multiplayer games openly on GitHub.</p>
+              <p class="spec-line">Node.js &middot; MediaPipe Vision &middot; TensorFlow.js &middot; HTML5 Canvas &middot; AutoHotkey</p>
             </div>
           </div>
         </article>
@@ -253,32 +316,14 @@
         <address>Phường Bến Cát, TP. Hồ Chí Minh (Ben Cat, Ho Chi Minh City), Vietnam</address>
       </div>
       <ul class="footer-nav" aria-label="External links">
-        <li><a href="https://github.com/nguyenbill296william-debug" target="_blank" rel="noopener noreferrer">GitHub &#8599;</a></li>
-        <li><a href="https://nguyenbill296william-debug.github.io/ares-nav/" target="_blank" rel="noopener noreferrer">ARES-NAV &#8599;</a></li>
+        <li><a href="./index.html">Home</a></li>
         <li><a href="./achievements.html">Achievements</a></li>
         <li><a href="./about.html">About</a></li>
+        <li><a href="https://github.com/nguyenbill296william-debug" target="_blank" rel="noopener noreferrer">GitHub &#8599;</a></li>
       </ul>
     </div>
   </footer>
 
-  <script>
-    (function () {
-      const tabs = document.querySelectorAll('.tab-btn');
-      const items = document.querySelectorAll('.project-entry');
-      tabs.forEach((btn) => {
-        btn.addEventListener('click', () => {
-          const f = btn.dataset.filter;
-          tabs.forEach((t) => {
-            const active = t === btn;
-            t.classList.toggle('active', active);
-            t.setAttribute('aria-selected', String(active));
-          });
-          items.forEach((el) => {
-            el.classList.toggle('is-hidden', f !== 'all' && el.dataset.category !== f);
-          });
-        });
-      });
-    })();
-  </script>
+  <script src="./main.js"></script>
 </body>
 </html>
